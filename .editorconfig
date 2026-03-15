@@ -1,0 +1,14 @@
+[*]
+# インデントにタブを使用する
+indent_style = tab
+indent_size = 4
+
+# 改行コードを LF (\n) に固定する
+end_of_line = lf
+
+# ファイルの末尾に空行を入れる（一般的な規約）
+insert_final_newline = true
+
+[*.cs]
+# 名前空間をファイルスコープに強制する
+csharp_style_namespace_declarations = file_scoped:warning
